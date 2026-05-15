@@ -1,0 +1,15 @@
+{
+  "name": "alfacode-team/module-template",
+  "description": "Auto-generated module",
+  "type": "library",
+  "autoload": {
+    "psr-4": {
+      "AlfacodeTeam\\ModuleTemplate\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^8.2"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
